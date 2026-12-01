@@ -1,0 +1,8 @@
+{
+  "name": "PatentAgent - 智能专利撰写助手",
+  "description": "基于大语言模型的智能专利申请文件撰写工作台，支持技术要素提炼、分章节生成、版本管理、Mermaid专利附图绘制与全局重构润色。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

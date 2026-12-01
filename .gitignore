@@ -1,8 +1,24 @@
-*__pycache__/
-.venv/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
 .env
-.python-version
-uv.lock
-nohup.out
-auth_config.toml
-*CLAUDE.md
+.env.local
+.env.*.local
+
+# Logs & runtime artifacts
+*.log
+npm-debug.log*
+.playwright-cli/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
